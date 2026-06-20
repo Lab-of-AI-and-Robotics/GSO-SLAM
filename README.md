@@ -8,7 +8,7 @@
 
 <h3 align="center"> IEEE Robotics and Automation Letters, 2026 </h3>
 
-[Paper](https://arxiv.org/pdf/2602.11714) | [Video](https://www.youtube.com/watch?v=io5RmjNzkik&t)
+[Project_page](https://lab-of-ai-and-robotics.github.io/GS-SLAM-Family/) | [Paper](https://arxiv.org/pdf/2602.11714) | [Video](https://www.youtube.com/watch?v=io5RmjNzkik&t)
 
 </div>
 
